@@ -1,0 +1,4 @@
+{
+  "min_tensile_mpa": 200,
+  "max_density_g_cm3": 8.0
+}
